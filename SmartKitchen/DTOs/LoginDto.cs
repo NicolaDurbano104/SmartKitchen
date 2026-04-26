@@ -1,0 +1,3 @@
+﻿namespace SmartKitchen.DTOs;
+
+public record LoginDto(string Email, string Password);
